@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📚 Koodo Reader to Obsidian Sync
+# 📚 Koodo Reader to Obsidian
 
 <!-- 语言切换导航栏 -->
 <p>
