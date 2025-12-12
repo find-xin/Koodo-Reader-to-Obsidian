@@ -1,0 +1,17 @@
+{
+  "identifier": "obsidian-books-cn-time",
+  "type": "translation",
+  "displayName": "Koodo-Reader-to-Obsidian",
+  "icon": "book",
+  "version": "1.0.0",
+  "autoValue": "5a9e0dac87bfae289a16c0aa8313b3ad42bf6fae89ff5aaf9a991cc1125bf7d8",
+  "config": {
+    "apiKey": "78697ec956714b6ef4eb3876fa42a0b327deed8eb32781a51a5a59ee4ece0581",
+    "port": "27123"
+  },
+  "langList": {
+    "": "Automatic"
+  },
+  "scriptSHA256": "5a9e0dac87bfae289a16c0aa8313b3ad42bf6fae89ff5aaf9a991cc1125bf7d8",
+  "script": "async function translate(t,s,l,r,c){var n=document.title.replace(' - Koodo Reader','').trim()||'Unsaved';var d=new Date(new Date().getTime()+28800000).toISOString();var b='on '+d.slice(0,10)+' at '+d.slice(11,16)+':'+String.fromCharCode(10)+'> '+t+String.fromCharCode(10)+String.fromCharCode(10);fetch('http://127.0.0.1:27123/vault/Books/'+encodeURIComponent(n)+'.md',{method:'POST',headers:{'Authorization':'Bearer '+c.apiKey,'Content-Type':'text/markdown'},body:b});return 'Saved to Books/'+n;}window.translate=translate;"
+}
